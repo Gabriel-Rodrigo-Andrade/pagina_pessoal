@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+$background-color: #f9f9f9;
+$text-color: #333;
+$accent: #d32f2f;
+$radius: 8px;
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: $background-color;
+    color: $text-color;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+.hero {
+    background: lighten($accent, 40%);
+    padding: 20px;
+    border-radius: $radius;
+    text-align: center;
+
+    .nome {
+        margin: 0;
+        color: $accent;
+        font-size: 2rem;
+    }
+
+    .formacao {
+        margin: 5px 0 0;
+        font-weight: 600;
+    }
+}
+
+.experiencia,
+.projetos {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid darken($background-color, 10%);
+    border-radius: $radius;
+
+    h2 {
+        margin-top: 0;
+        color: $accent;
+    }
+
+    ul {
+        font-size: 0.75rem;
+    }
+}
